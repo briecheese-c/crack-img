@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460" font-family="'Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" fill="#444">
+<style>
+.p{opacity:0;animation:t 12s step-end infinite}
+.b{animation-delay:3s}.c{animation-delay:6s}.d{animation-delay:9s}
+@keyframes t{0%{opacity:1}25%{opacity:0}100%{opacity:0}}
+</style>
+<rect width="720" height="460" rx="18" fill="#a9c4cf"/>
+<rect x="14" y="14" width="620" height="432" rx="12" fill="#fff" stroke="#7d9aa6" stroke-dasharray="4 4"/>
+<text x="34" y="46" font-size="13">TODAY <tspan fill="#e4572e" font-weight="700">17</tspan> | TOTAL 20481</text>
+<text x="230" y="46" font-size="17" font-weight="700" fill="#2f6f86">들어왔으면 방명록 쓰고 가라</text>
+<g fill="#4f8ba1"><rect x="630" y="70" width="76" height="38" rx="6"/><rect x="630" y="114" width="76" height="38" rx="6"/><rect x="630" y="158" width="76" height="38" rx="6"/><rect x="630" y="202" width="76" height="38" rx="6"/></g>
+<g fill="#fff" text-anchor="middle" font-size="14"><text x="668" y="94">홈</text><text x="668" y="138">사진첩</text><text x="668" y="182">다이어리</text><text x="668" y="226">방명록</text></g>
+<g class="p a"><rect x="628" y="70" width="78" height="38" rx="6" fill="#fff" stroke="#7d9aa6"/><text x="668" y="94" text-anchor="middle" font-size="14" font-weight="700">홈</text>
+<rect x="34" y="66" width="576" height="250" rx="8" fill="#ffe9c9"/><rect x="34" y="236" width="576" height="80" fill="#d9a870"/><rect x="70" y="96" width="110" height="80" fill="#bfe3f5" stroke="#fff" stroke-width="6"/><rect x="420" y="190" width="150" height="70" rx="8" fill="#7fa8d8"/><circle cx="300" cy="180" r="26" fill="#ffdcc2"/><path d="M272 178a28 28 0 0 1 56 0l-10-8-36 2z" fill="#8a5a3c"/><rect x="280" y="206" width="40" height="56" rx="8" fill="#5b7fb5"/>
+<text x="34" y="350">오늘의 기분: 😑</text><text x="34" y="380" fill="#888">일촌평 · 야 너 왜 내 일촌 신청 안 받아</text></g>
+<g class="p b"><rect x="628" y="114" width="78" height="38" rx="6" fill="#fff" stroke="#7d9aa6"/><text x="668" y="138" text-anchor="middle" font-size="14" font-weight="700">사진첩</text>
+<rect x="34" y="66" width="280" height="250" fill="#c8d8b8"/><rect x="330" y="66" width="280" height="250" fill="#e3c1c9"/><text x="34" y="350">제목: 수학여행 (스크랩 금지)</text><text x="34" y="380" fill="#888">└ 뒤에 찍힌 애 누구냐 ㅋㅋ  └ 지워라</text></g>
+<g class="p c"><rect x="628" y="158" width="78" height="38" rx="6" fill="#fff" stroke="#7d9aa6"/><text x="668" y="182" text-anchor="middle" font-size="14" font-weight="700">다이어리</text>
+<rect x="34" y="66" width="576" height="314" rx="8" fill="#fbf8ef"/><text x="60" y="110" fill="#999">AM 02:47</text><text x="60" y="160" font-size="19">오늘 걔가 웃었다.</text><text x="60" y="194" font-size="19">나 보고 웃은 건 아니다.</text></g>
+<g class="p d"><rect x="628" y="202" width="78" height="38" rx="6" fill="#fff" stroke="#7d9aa6"/><text x="668" y="226" text-anchor="middle" font-size="14" font-weight="700">방명록</text>
+<rect x="34" y="66" width="576" height="90" rx="8" fill="#eef4f6"/><text x="54" y="100">No.211</text><text x="54" y="130">퍼가요~♡</text><rect x="34" y="170" width="576" height="120" rx="8" fill="#fff3d6"/><text x="54" y="204">No.212 · 받는 사람: 너</text><text x="54" y="246" font-size="19">🔒 비밀이야</text></g>
+</svg>
